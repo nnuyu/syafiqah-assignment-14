@@ -1,0 +1,109 @@
+body
+{ margin: 0;
+  font-family: times new roman;
+  color: darkgreen;
+  background-color: darkolivegreen;
+
+}
+
+.navbar
+{background-color: #2E3B23 ;
+ padding: 20px}
+
+.navbar ul
+{list-style: none;
+ display: flex;
+ justify-content: center;
+ gap: 30px;
+ margin: 0;
+ padding: 0;}
+
+.navbar ul li a 
+ {color: whitesmoke;
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 14px;}
+
+.navbar ul li a:hover
+{ text-decoration:underline; }
+
+.image
+{
+
+margin-right: 20px;
+margin-left: 20px;
+border-radius: 10px;
+box-shadow: 15px
+
+}
+
+a
+{
+  color: darkgreen;
+}
+
+a:hover
+{
+  color: black;
+  text-decoration: underline;
+}
+
+
+h1
+{
+text-align:center ;
+color: darkgreen;
+padding: 20px;
+}
+
+table
+{
+  width: 90%;
+  margin: 20px;
+  border-collapse: collapse;
+  background-color: darkgreen;
+}
+
+th, td
+{
+  border: 10px;
+  padding: 15px;
+  text-align: CENTER;
+  vertical-align: middle;
+
+}
+
+th
+{
+  background-color:darkgreen;
+  color: whitesmoke;
+}
+
+.image
+{
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  box-shadow: 15px;
+}
+
+a: hover
+{
+color: black;
+text-decoration: underline;
+}
+
+
+footer
+{
+  color: whitesmoke;
+  margin-top: auto;
+  background-color: #2E3B23;
+  color: #F5FDC;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+
+}
+

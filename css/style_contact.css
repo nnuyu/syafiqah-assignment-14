@@ -1,0 +1,77 @@
+body
+{ margin: 0;
+  font-family: times new roman;
+  color: darkgreen;
+  background-color: darkolivegreen;
+
+}
+
+.navbar
+{background-color: #2E3B23 ;
+ padding: 20px}
+
+.navbar ul
+{list-style: none;
+ display: flex;
+ justify-content: center;
+ gap: 30px;
+ margin: 0;
+ padding: 0;}
+
+.navbar ul li a 
+ {color: whitesmoke;
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 14px;}
+
+.navbar ul li a:hover
+{ text-decoration:underline; }
+
+
+.contact-table
+{
+margin: auto;
+border-collapse: separate;
+border-spacing: 20px ;
+
+}
+
+.contact-table td
+{
+background-color: 5F7333;
+padding: 15px;
+border-radius: 15px;
+box-shadow: 4px ;
+vertical-align: middle;
+text-align: left;
+font-size: 18px;
+}
+
+.contact-table img
+{
+width: 60px;
+height: 60px;
+vertical-align: middle;
+margin-right: 15px;
+border-radius: 10px;
+transition: tranform 3s;
+}
+
+.contact-table img
+{
+tranform: scale(1.1);
+}
+
+footer
+{
+  color: whitesmoke;
+  margin-top: auto;
+  background-color: #2E3B23;
+  color: #F5FDC;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+
+}
+

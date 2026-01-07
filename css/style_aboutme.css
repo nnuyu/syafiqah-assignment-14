@@ -1,0 +1,110 @@
+body
+{ margin: 0;
+  font-family: times new roman;
+  color: #F5F5DC;
+  background-color: darkolivegreen;
+
+}
+
+.navbar
+{background-color: #2E3B23 ;
+ padding: 20px}
+
+.navbar ul
+{list-style: none;
+ display: flex;
+ justify-content: center;
+ gap: 30px;
+ margin: 0;
+ padding: 0;}
+
+.navbar ul li a 
+ {color: whitesmoke;
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 14px;}
+
+.navbar ul li a:hover
+{ text-decoration:underline; }
+
+.aboutme
+{
+  background-color: #556B2F;
+  color: F5F5DC;
+  padding: 25px;
+  border-radius: 15PX;
+  box-shadow: 20px
+  line-height: 1;
+  width: fit-content;
+  margin: 20px;
+  font-style: normal;
+}
+
+.address
+{
+  background-color: #556B2F;
+  color: F5F5DC;
+  padding: 25px;
+  border-radius: 15PX;
+  box-shadow: 20px;
+  line-height: 1;
+  width: fit-content;
+  margin: 20px;
+  font-style: italic;
+}
+
+.things
+{
+  background-color: #556B2F;
+  color: F5F5DC;
+  padding: 25PX;
+  border-radius: 15PX;
+  box-shadow: 20px;
+  line-height: 1;
+  width: fit-content;
+  margin: 20px;
+  font-style: normal;
+}
+
+h1
+{
+  font-size: 60px;
+}
+
+footer
+{
+  margin-top: auto;
+  background-color: #2E3B23;
+  color: #F5FDC;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 14px;
+
+}
+
+.boom
+{
+
+  background-color: #556B2F;
+  color: F5F5DC;
+  padding: 25PX;
+  border-radius: 15PX;
+  box-shadow: 20px;
+  line-height: 1;
+  width: fit-content;
+  margin: 20px;
+  font-style: normal;
+}
+
+.table
+{
+  color: whitesmoke;
+  width: 95%;
+  height: 70%;
+  margin: 50px;
+  border: 5px solid black ;
+  background-color: #556B2F;
+  text-align: center;
+}
+
